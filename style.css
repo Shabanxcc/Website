@@ -549,3 +549,324 @@ body::before {
         0 15px 40px rgba(65, 180, 170, 0.20),
         inset 0 0 35px rgba(255, 255, 255, 0.35);
 }
+
+/* =================================
+   MIKU WEBSITE - RESPONSIVE DESIGN
+   Laptop design remains unchanged
+================================= */
+
+/* TABLETS */
+@media screen and (max-width: 768px) {
+
+    nav {
+        padding: 16px 22px;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .newlinks {
+        gap: 18px;
+    }
+
+    .newlinks a {
+        font-size: 14px;
+    }
+
+    .buttons button {
+        padding: 9px 15px;
+        font-size: 13px;
+    }
+
+    .HERO {
+        margin: 20px 22px;
+        min-height: 500px;
+        padding: 65px 28px 260px;
+        text-align: left;
+    }
+
+    .HERO .hero {
+        width: 100%;
+        text-align: left;
+    }
+
+    .HERO .hero h1 {
+        font-size: 46px;
+        margin-top: 20px;
+        left: 0;
+    }
+
+    .HERO .hero p {
+        font-size: 14px;
+        max-width: 65%;
+    }
+
+    .HERO .hero-images img {
+        height: 58%;
+        max-height: 300px;
+        max-width: 85%;
+        width: auto;
+        right: 0;
+        bottom: 0;
+        object-fit: contain;
+        object-position: bottom right;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr 1fr;
+        gap: 22px;
+        margin: 25px 22px;
+    }
+
+    .info-cards {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+/* MOBILE PHONES */
+@media screen and (max-width: 480px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* NAVBAR */
+    nav {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        gap: 16px 8px;
+        padding: 16px;
+    }
+
+    nav .logo h2 {
+        font-size: 22px;
+    }
+
+    .newlinks {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        justify-content: center;
+        gap: clamp(12px, 5vw, 22px);
+    }
+
+    .newlinks a {
+        font-size: 12px;
+        gap: 4px;
+    }
+
+    .newlinks i {
+        font-size: 17px;
+    }
+
+    .buttons {
+        display: flex;
+        gap: 7px;
+    }
+
+    .buttons button {
+        padding: 8px 12px;
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+
+    /* MAIN MIKU CARD */
+    .HERO {
+        display: block;
+        position: relative;
+        margin: 15px 12px;
+        padding: 65px 20px 275px;
+        min-height: 550px;
+        border-radius: 22px;
+        overflow: hidden;
+        text-align: left;
+    }
+
+    .HERO .hero {
+        width: 100%;
+        position: relative;
+        z-index: 2;
+        text-align: left;
+    }
+
+    .HERO .hero h1 {
+        font-size: clamp(38px, 11vw, 48px);
+        margin-top: 22px;
+        margin-left: 0;
+        left: 0;
+    }
+
+    .HERO .hero p {
+        font-size: 13px;
+        line-height: 1.6;
+        margin: 14px 0;
+        max-width: 100%;
+    }
+
+    .HERO .hero a {
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+
+    /* MIKU IMAGE */
+    .HERO .hero-images img {
+        position: absolute;
+        height: auto;
+        width: auto;
+        max-width: 88%;
+        max-height: 285px;
+        right: 0;
+        bottom: 0;
+        object-fit: contain;
+        object-position: bottom right;
+        z-index: 5;
+    }
+
+    /* DECORATIONS */
+    .hero-logo {
+        top: 16px;
+        left: 18px;
+        font-size: 19px;
+    }
+
+    .hero-hearts {
+        top: 12px;
+        right: 18px;
+        font-size: 26px;
+    }
+
+    .hero-dots {
+        bottom: 13px;
+        left: 18px;
+        gap: 8px;
+    }
+
+    .hero-dots span {
+        width: 25px;
+    }
+
+
+    /* DASHBOARD */
+    .dashboard {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin: 25px 14px;
+    }
+
+    /* ARTWORK */
+    .artwork h2,
+    .recent-search h2 {
+        font-size: 20px;
+        margin-bottom: 13px;
+    }
+
+    .artworkcontainer {
+        display: flex;
+        gap: 12px;
+    }
+
+    .artcard {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .artcard img {
+        height: 155px;
+        object-fit: cover;
+    }
+
+    .artwork button {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+
+    /* RECENT SEARCH */
+    .search-item {
+        padding: 13px;
+        border-radius: 12px;
+    }
+
+    .search-item p {
+        font-size: 12px;
+    }
+
+
+    /* INFO CARDS */
+    .info-cards {
+        display: flex;
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    .info-card {
+        width: 100%;
+        padding: 16px;
+        gap: 13px;
+    }
+
+    .info-card h1 {
+        font-size: 30px;
+        flex-shrink: 0;
+    }
+
+    .info-card h3 {
+        font-size: 15px;
+    }
+
+    .info-card p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+}
+
+
+/* VERY SMALL PHONES */
+@media screen and (max-width: 360px) {
+
+    nav {
+        padding: 13px 12px;
+    }
+
+    .buttons button {
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+
+    .newlinks {
+        gap: 13px;
+    }
+
+    .HERO {
+        margin: 12px 10px;
+        padding: 65px 16px 255px;
+        min-height: 530px;
+    }
+
+    .HERO .hero h1 {
+        font-size: 38px;
+    }
+
+    .HERO .hero p {
+        font-size: 12px;
+    }
+
+    .HERO .hero-images img {
+        max-width: 90%;
+        max-height: 260px;
+    }
+
+    .dashboard {
+        margin: 20px 12px;
+    }
+
+    .artcard img {
+        height: 140px;
+    }
+}
+
+
