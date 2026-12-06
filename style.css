@@ -1,0 +1,551 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    background-color: #f5f3f0;
+    font-family:'Poppins',sans-serif;
+    
+}
+nav{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    
+}
+.newlinks{
+    display:flex;
+    gap:30px;
+}
+.newlinks a{
+    text-decoration: none;
+    color: #333;
+    font-size:16px;
+}
+.buttons button{
+   padding: 10px 22px;
+    border: none;
+    border-radius: 20px;
+    background-color: #b8f0e9;
+    color: #333;
+    font-size: 14px;
+    cursor: pointer;
+}
+.buttons button:last-child{
+    background-color: #333;
+    color:white;
+}
+
+.HERO{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color:#b8f0e9 ;
+    margin: 30px 50px;
+    padding:40px;
+    border-radius: 25px;
+    min-height: 350;
+    position: relative;
+overflow: hidden;
+    
+}
+.hero{
+    width:50%; 
+}
+.hero h1{
+    font-size: 55px;
+    color: #333;
+    
+}
+
+.hero p{
+    font-size: 16px;
+    margin:20px 0;
+    line-height: 1.6;
+}
+.hero-images{
+    width: 45%;
+    right: 6%;
+
+}
+.hero-images img{
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+
+}
+.hero a{
+     display: inline-block;
+    text-decoration: none;
+    background-color: #333;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    margin-top: 10px;
+}
+.buttons button:hover{
+    opacity:0.8;
+}
+.hero a:hover{
+    background-color:#555;
+}
+.dashboard{
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr;
+    gap: 25px;
+    margin: 30px 50px;
+    align-items: start;
+}
+.artwork h2,
+.recent-search h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.artworkcontainer {
+    display: flex;
+    gap: 12px;
+}
+
+.artcard{
+    flex: 1;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.artcard img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+.artwork button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 12px;
+    background-color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.search-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #79c9c7;
+    border-radius: 12px;
+    color: white;
+}
+
+.search-item p {
+    font-size: 13px;
+}
+.info-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.info-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.info-card h1 {
+    color: #43bfc0;
+    font-size: 32px;
+}
+
+.info-card h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.info-card p {
+    font-size: 12px;
+    color: #666;
+}
+@media (max-width: 768px) {
+    body {
+        background-color: lightblue;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .dashboard {
+        grid-template-columns: 1fr;
+        margin: 20px;
+    }
+
+    .HERO {
+        margin: 20px;
+        padding: 25px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero {
+        width: 100%;
+    }
+
+    .hero-images {
+        width: 100%;
+    }
+
+    .hero-images img {
+        height: 250px;
+    }
+
+    nav {
+        padding: 15px;
+    }
+
+}
+.artcard {
+    transition: transform 0.3s ease;
+}
+
+.artcard:hover {
+    transform: translateY(-5px);
+}
+body {
+    background: linear-gradient(
+        135deg,
+        #f8f5f2,
+        #eaf8f6
+    );
+
+    font-family: Arial, sans-serif;
+}
+.hero-logo {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #e73591;
+}
+
+.hero-hearts {
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    color: #ed83b5;
+    font-size: 35px;
+}
+
+.hero-hearts span:last-child {
+    font-size: 20px;
+}
+
+.hero-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 50px;
+    display: flex;
+    gap: 12px;
+}
+
+.hero-dots span {
+    width: 35px;
+    height: 4px;
+    background-color: #8eaaa9;
+    border-radius: 10px;
+}
+
+.hero-dots .active {
+    background-color: white;
+}
+.artcard img {
+    transition: transform 0.4s ease;
+}
+
+.artcard:hover img {
+    transform: scale(1.08);
+}
+.search-item {
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.search-item:hover {
+    transform: translateX(5px);
+}
+
+.info-card {
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+}
+
+.info-card h1 {
+    background: linear-gradient(135deg, #23c6c5, #8178df);
+    -webkit-background-clip: text;
+    color: transparent;
+    font-size: 35px;
+}
+.search-item:nth-child(2) {
+    background-color: #7accc8;
+}
+
+.search-item:nth-child(3) {
+    background-color: #559eb1;
+}
+
+.search-item:nth-child(4) {
+    background-color: #52677f;
+}
+
+.search-item:nth-child(5) {
+    background-color: #394a5c;
+}
+
+.search-item:nth-child(6) {
+    background-color: white;
+    color: #333;
+    border: 1px solid #ddd;
+}
+.artcard {
+    position: relative;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.artcard img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.art-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 12px 8px;
+    color: white;
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.7)
+    );
+}
+
+.art-info p {
+    font-size: 11px;
+}
+button {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+.newlinks a {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+}
+
+.newlinks i {
+    font-size: 20px;
+}
+.art-card {
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.art-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+body {
+    position: relative;
+    background: #f3f9f7;
+    isolation: isolate;
+}
+
+/* Faded Miku wallpaper behind everything */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background-image: url("miku-hero.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 750px auto;
+
+    opacity: 0.10;
+    filter: blur(1px);
+}
+
+.HERO img {
+    position: absolute;
+
+    right: 0%;
+    bottom: 0;
+
+    height: 115%;
+    width: auto;
+
+    object-fit: contain;
+    object-position: bottom;
+
+    z-index: 5;
+
+   
+
+    filter: drop-shadow(
+        0 8px 12px rgba(40, 100, 100, 0.12)
+    );
+}
+.hero h1 {
+    position: relative;
+    left: 10px;
+    margin-top: 65px;
+    
+}
+.info-card {
+    margin-top: 4;
+    padding-top: 4;
+    align-self: start;
+    
+}
+
+.HERO{
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    border-radius: 28px;
+
+    background:
+        radial-gradient(
+            circle at 75% 25%,
+            rgba(255,255,255,0.30),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 15% 100%,
+            rgba(255,255,255,0.35),
+            transparent 40%
+        ),
+        linear-gradient(
+            120deg,
+            #b9f0e9,
+            #a9e9e3,
+            #bcefe9
+        );
+
+    box-shadow:
+        0 12px 30px rgba(65,160,150,0.12);
+}
+
+/* Soft curved shape */
+.HERO::before {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    left: -160px;
+    bottom: -300px;
+    
+
+    border-radius: 50%;
+    background: rgba(255,255,255,0.30);
+
+    z-index: 0;
+    pointer-events: none;
+}
+
+
+/* Snowfall layer — stays behind Miku */
+.HERO::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(circle, white 2px, transparent 3px),
+        radial-gradient(circle, white 1.5px, transparent 2.5px),
+        radial-gradient(circle, white 2px, transparent 3px),
+        radial-gradient(circle, white 1px, transparent 2px);
+
+    background-size: 130px 130px, 190px 190px,
+                     230px 230px, 160px 160px;
+
+    background-position: 10px 20px, 70px 90px,
+                         120px 40px, 40px 110px;
+
+    animation: snowfall 7s linear infinite;
+}
+
+@keyframes snowfall {
+    from {
+        background-position: 10px 20px, 70px 90px,
+                             120px 40px, 40px 110px;
+    }
+
+    to {
+        background-position: 10px 300px, 70px 390px,
+                             120px 340px, 40px 410px;
+    }
+}
+
+/* Keep text above snow */
+.HERO .hero {
+    position: relative;
+    z-index: 2;
+}
+
+/* Keep decorative elements visible */
+.HERO .hero-logo,
+.HERO .hero-hearts,
+.HERO .hero-dots {
+    z-index: 6;
+}
+/* Miku card gradient effect */
+.HERO {
+    background:
+        radial-gradient(
+            circle at 80% 20%,
+            rgba(255, 255, 255, 0.85),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 10% 90%,
+            rgba(255, 255, 255, 0.45),
+            transparent 40%
+        ),
+        linear-gradient(
+            120deg,
+            #d9fff9 0%,
+            #a8eee5 45%,
+            #83ded8 100%
+        );
+
+    box-shadow:
+        0 15px 40px rgba(65, 180, 170, 0.20),
+        inset 0 0 35px rgba(255, 255, 255, 0.35);
+}
